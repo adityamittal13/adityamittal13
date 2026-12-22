@@ -2,7 +2,7 @@
  
 ### About Me 
        
-Hey, I'm Aditya, a 22-year-old entrepreneur with a mission to use technology and my knowledge in cloud computing, AI, and ML to build impactful products and services. I'm currently working @ Google as a Software Engineer on the GKE AI Inference team. 
+Hey, I'm Aditya, an entrepreneur with a mission to use technology and my knowledge in cloud computing, AI, and ML to build impactful products and services. I'm currently working @ Google as a Software Engineer on the GKE AI Inference team. 
     
 My goal in life is to bring about social change and enable solutions to pressing issues the world faces using emerging technologies. 
     
