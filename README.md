@@ -2,40 +2,16 @@
  
 ### About Me 
        
-Hey, I'm Aditya, a 20-year-old entrepreneur with a mission to use technology and my knowledge in cloud computing, AI, and ML to build impactful products and services.         
+Hey, I'm Aditya, a 22-year-old entrepreneur with a mission to use technology and my knowledge in cloud computing, AI, and ML to build impactful products and services. I'm currently working @ Google as a Software Engineer on the GKE AI Inference team. 
     
 My goal in life is to bring about social change and enable solutions to pressing issues the world faces using emerging technologies. 
     
-### Recent Ventures 
-<ul> 
-  <li> &nbsp; Participated in a paid computer vision internship at CMU's Tarr Lab, creating debiasing systems on SOTA computer vision models to increase validation accuracy for minority classes. </li>
-  <li> &nbsp; Developed ScottyConnect through CMUBTG, a platform to showcase the course pathways of upperclassmen and help guide underclassmen learning.  </li>
-</ul>
- 
 ### My Publications
 <ul>
-   <li><a href="http://multiplication-transducers.s3-website-us-west-1.amazonaws.com/">Determining Smallest Path Size of Multiplication Transducers Without a Restricted Digit Set</a></li>
-  <li><a href="https://horizonreport1.s3-us-west-1.amazonaws.com/report.html">Mendelian Randomization for Causal Inference of Blood-Related Risk Factors on Infectious Diseases</a></li>
-  <li><a href="http://asdrp.s3-website-us-west-1.amazonaws.com/">Using Machine Learning to Determine the Causal Relationship of Age on COVID-19 Symptom Progression Period, Infection Rate Percentage, and Recurring Symptoms</a></li>
+   <li><a href="https://arxiv.org/pdf/2502.09328">Copilot arena: A platform for code llm evaluation in the wild</a></li>
+  <li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/98ddf59eb1c622132a1cf04cb5f59ac7-Paper-Conference.pdf">EditBench: Evaluating LLM abilities to perform real-world instructed code edits</a></li>
+  <li><a href="https://arxiv.org/pdf/2603.24586">Comparing developer and llm biases in code evaluation</a></li>
 </ul>
-
-### Skills 
-<p>
-<img src = "https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
-<img src="https://img.shields.io/badge/GraphQl-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white"/>
-<p>
 
 <h3 align="center">Find me on</h3>
 <p align="center"><a 
